@@ -1,0 +1,233 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+     
+    
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.logo svg {
+    margin-left: 4px;
+    border-radius: 50px;
+    padding: 8px;
+    background-color: #f5f5f5;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    font-size: 16px;
+}
+
+.mother {
+    display: flex;
+    display: flex;
+    gap: 50px;
+    padding-left: 60px;
+
+
+
+}
+
+.left {
+    width: 250px;
+    height: 450px;
+    background-image: url(./images/rachel\ khong\ 1@2x.png);
+    background-position: center;
+    background-size: cover;
+
+}
+
+.right {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.title {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.cover {
+    font-size: 14px;
+    font-weight: normal;
+    color: gray;
+}
+
+.author {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.genre {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.rating img {}
+
+.rating a {
+    margin-left: 200px;
+    font-size: 13px;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.text {
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+.stock {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.buttons {
+    display: flex;
+    /* flex-wrap: wrap; */
+    gap: 10px;
+}
+
+.btn {
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    background-color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.selected {
+    border-color: #000;
+    font-weight: bold;
+    background-color: #f9f9f9;
+}
+
+.button {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.button button {
+    text-align: center;
+    width: 20vw;
+    height: 7vh;
+    border-radius: 10px ;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+    border: 1px solid red;
+   
+}
+
+
+
+.texts h4 {
+    text-align: center;
+    font-size: 20px;
+}
+
+.cards {
+    display: flex;
+    padding-left: 200px;
+    gap: 90px;
+}
+
+.images img {
+    width: 99vw;
+    height: 30vh;
+    overflow: hidden;
+
+}
+
+.footer {
+    background-color: black;
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-x: hidden;
+
+}
+
+#links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+}
+
+.Library {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    text-align: center;
+
+}
+
+.Library span a {
+    text-decoration: none !important;
+}
+
+.get {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+
+.hr {
+    width: 100%;
+    border: 1px solid white;
+    height: 1vh;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+}
+
+.last {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    color: white;
+}

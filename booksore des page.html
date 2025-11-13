@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookdiverse - Setup Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 80vh;
+            justify-content: space-between;
+            background-color: #fff;
+            color: #333;
+        }
+
+        .container {
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: lighter;
+            color: #444;
+            margin-bottom: 20px;
+        }
+
+        textarea {
+            width: 80%;
+            max-width: 500px;
+            height: 100px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+            resize: none;
+        }
+
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 30px;
+            background-color: #f25d80;
+            border: none;
+            border-radius: 25px;
+            color: #fff;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #e54b6c;
+        }
+
+        .footer {
+            background-color: black;
+            /* width: 100vw;
+    height: 60vh; */
+            display: flex;
+            flex-direction: column;
+            /* gap: 10px; */
+            overflow-x: hidden;
+
+        }
+
+        #links {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 70px;
+        }
+        .button a{
+            background-color: #e54b6c;
+            color: white;
+            text-decoration: none;
+            border-radius: 2px;
+            border: none;
+
+        }
+
+        .Library {
+            display: flex;
+            flex-direction: column;
+            color: white;
+            text-align: center;
+
+        }
+
+        .Library span a {
+            text-decoration: none !important;
+        }
+
+        .get {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: center;
+        }
+
+        .hr {
+            width: 100%;
+            border: 1px solid white;
+            height: 1vh;
+            border-top: 0;
+            border-left: 0;
+            border-right: 0;
+        }
+
+        .last {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 70px;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>
+            You are one step away from setting up your profile! Kindly write a short <br>
+            description about your bookstore in the box below.
+        </h2>
+        <textarea placeholder="Not more than 50 words"></textarea>
+        <button>Submit</button>
+    </div>
+
+
+    <div class="footer">
+        <div class="images">
+            <img src="./images/Frame 35701.png" alt="">
+        </div>
+        <div id="links">
+            <div class="button">
+                <button><a href="#">Login</a></button>
+            </div>
+            <div class="Library">
+                <b>Library</b>
+                <span>Genres</span>
+                <span>Languages</span>
+                <span>Authors</span>
+
+            </div>
+
+            <div class="Library">
+                <b>Company</b>
+                <span><a href="#" class="text-light">About Us</a></span>
+                <span><a href="#" class="text-light">Help</a></span>
+                <span><a href="#" class="text-light">Become A Partner</a></span>
+
+            </div>
+
+
+            <div class="get">
+                <b class="text-light">Get the app</b>
+                <div style=" display: flex; gap: 20px;">
+                    <img src="./images/cd389093021f44f2864d2b0501ca36fec5ce996c.png" alt="">
+                    <img src="./images/4369ebce2b58fdfc387af8a3d92dd8851d41688a (1).png" alt="">
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="hr"></div>
+
+        <div class="last">
+            <div style="display: flex;">
+                <span>contact us:</span>
+                <img src="./images/logos_facebook.png" alt="" style="width: 20px; height: 20px;">
+                <img src="./images/skill-icons_instagram.png" alt="" style="width: 20px; height: 20px;">
+                <img src="./images/prime_twitter.png" alt="" style="width: 20px; height: 20px;">
+                <img src="./images/Vector (4).png" alt="" style="width: 20px; height: 20px;">
+
+            </div>
+            <span>Terms and privacy</span>
+            <span>Delivery & return</span>
+
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

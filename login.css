@@ -1,0 +1,155 @@
+ .body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 70vh;
+      margin: 0;
+      overflow: hidden;
+    }
+
+    /* .login-container {
+      border: 1px solid #ccc;
+      padding: 30px;
+      width: 350px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      border-radius: 10px;
+    } */
+    .logo {
+      font-size: 48px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      background-color: black;
+      border: 0;
+    }
+
+    .heading {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .email{
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      box-sizing: border-box;
+      }
+    
+
+    .remember-me {
+      display: flex;
+      align-items: center;
+      margin: 10px 0;
+      font-size: 14px;
+       justify-content: start;
+    }
+
+    .remember-me input {
+      margin-right: 8px;
+    }
+
+    .login-button {
+      width: 100%;
+      padding: 14px;
+      background-color: #f06277;
+      border: none;
+      color: white;
+      font-size: 18px;
+      border-radius: 20px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    .login-button:hover {
+      background-color: #e15169;
+    }
+
+    .forgot-password {
+      margin-top: 15px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .register {
+      margin-top: 10px;
+      font-size: 13px;
+          }
+
+    .register a {
+      color: #3366cc;
+      text-decoration: none;
+    }
+
+    .register a:hover {
+      text-decoration: underline;
+    }
+
+    .images{
+      height: 30vh;
+    }
+
+    .footer {
+    background-color: black;
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-x: hidden;
+    
+}
+#links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+}
+
+.botton {
+    display: flex;
+    gap: 10px;
+}
+.botton .btn{
+  background-color: #e15169;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  width: 80px;
+}
+
+.Library{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    text-align: center;
+    
+}
+.Library span  a {
+    text-decoration: none !important ;
+}
+.get{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+
+.hr{
+    width: 100%;
+    border: 1px solid white;
+    height: 1vh;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+}
+.last{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    color: white;
+}
