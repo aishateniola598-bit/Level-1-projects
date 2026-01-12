@@ -7,6 +7,7 @@
     position: relative;
     top: 0;
 }
+.bg-image img, img {max-width:100%;height:auto;display:block}
 .nav {
     display: flex;
     position: absolute;
@@ -106,12 +107,16 @@
 .container {
     display: flex;
     gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
 .container2 {
     display: flex;
     gap: 10px;
     margin: 50px;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 .new-release {
     text-align: center;
@@ -130,8 +135,8 @@
 
 .second-container {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-    gap: 5px;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 10px;
     justify-content: center;
     margin: 10px 10px;
 }
@@ -152,10 +157,10 @@
 
 .container3 {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-    gap: 5px;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
     justify-content: center;
-      margin: 10px 10px;
+    margin: 10px 10px;
 }
 
 .section {
@@ -166,11 +171,12 @@
     padding: 100px;
     padding-top: 100px;
     height: 370px;
+    gap: 20px;
 }
 
 .text {
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 60px;
+    font-size: 48px;
     font-weight: 600;
     margin: 0;
     color: white;
@@ -191,10 +197,9 @@
 
 .container4 {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-    gap: 5px;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 10px;
     justify-content: center;
-    /* margin: 10px 10px; */
 }
 
 .stores {
@@ -276,4 +281,38 @@
     align-items: center;
     gap: 70px;
     color: white;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 992px) {
+    .nav {
+        padding: 12px 20px;
+    }
+    .navleft img {width:180px}
+    .navright {gap:20px}
+    #body-text h6 {font-size:28px}
+    .text {font-size:36px}
+    .section {padding:40px;height:auto;flex-direction:column;align-items:flex-start}
+}
+
+@media (max-width: 768px) {
+    .nav {flex-direction:column;align-items:flex-start}
+    .navleft, .navright {width:100%;justify-content:space-between;padding:8px 16px}
+    .navright {flex-wrap:wrap;gap:8px}
+    #body-text {top:30%}
+    #body-text h6 {font-size:22px}
+    .second-container, .container3, .container4 {grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));}
+    .card-section h4 {font-size:20px}
+    .best-seller h4 {font-size:22px}
+    .bookstores h4 {font-size:22px}
+    .footer {height:auto;padding:30px}
+    .last {flex-direction:column;gap:12px}
+}
+
+@media (max-width: 480px) {
+    .navleft img {width:140px}
+    #body-text {top:28%}
+    #body-text h6 {font-size:18px}
+    .text {font-size:24px}
+    .section {padding:24px}
 }
